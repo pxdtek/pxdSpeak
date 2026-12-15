@@ -32,7 +32,8 @@ Voices download from the sherpa-onnx `tts-models` release on GitHub into `%LOCAL
 - **Ctrl + Alt + R**: read the selected text (press again to stop). Nothing selected? It reads the clipboard (can be turned off).
 - **Ctrl + Alt + P**: pause / resume. A Stop hotkey can be set too.
 - The selection is grabbed with a copy; your clipboard is put back right after (and kept out of Win+V history).
-- Tray menu: read selection, read clipboard, open the reader with the clipboard, pick voice, speed, settings.
+- Tray menu: read selection, read clipboard, open the reader with the clipboard, pick voice, speed, settings, send feedback.
+- **Send feedback** from the Settings tab or the tray menu: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system and its settings) is included only if you leave it ticked, and you can read it first.
 
 ## Word highlighting on web pages
 

@@ -586,7 +586,10 @@ public sealed class MainWindow : Window
         };
         var quit = new Button { Content = "Quit pxd Speak", HorizontalAlignment = HorizontalAlignment.Left };
         quit.Click += (_, _) => _quit?.Invoke();
-        app.Children.Add(new WrapPanel { Children = { quit, intro } });
+        var feedback = new Button { Classes = { "ghost" }, Content = "Send feedback", Padding = new Thickness(10, 4) };
+        ToolTip.SetTip(feedback, "Report a problem, ask a question or suggest an idea. You get a ticket to follow, and an answer by email if you leave one.");
+        feedback.Click += (_, _) => Feedback.Show(this);
+        app.Children.Add(new WrapPanel { Children = { quit, intro, feedback } });
         root.Children.Add(Card(app));
 
         root.Children.Add(Card(new StackPanel

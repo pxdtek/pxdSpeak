@@ -36,6 +36,8 @@ public static class SelfTest
             Doc(r);
             Catalog(r);
             Window(r);
+            var feedback = Feedback.SelfTest(dir);
+            Check(r, "send feedback: window drawn, ticket sent to a stand-in desk", feedback.Ok, feedback.Detail);
             BrandIcon.Write(Path.Combine(dir, "pxdSpeak.ico"));
             BrandIcon.Write(Path.Combine(dir, "icon.png"));
             Directory.CreateDirectory(Path.Combine(dir, "ext-icons"));

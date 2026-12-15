@@ -144,6 +144,9 @@ public partial class App : Application
         var open = new NativeMenuItem("Open pxd Speak…");
         open.Click += (_, _) => OpenWindow();
         menu.Add(open);
+        var feedback = new NativeMenuItem("Send feedback…");
+        feedback.Click += (_, _) => Feedback.Show(_window);
+        menu.Add(feedback);
         var quit = new NativeMenuItem("Quit");
         quit.Click += (_, _) => Quit();
         menu.Add(quit);
