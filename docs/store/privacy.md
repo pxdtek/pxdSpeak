@@ -1,12 +1,21 @@
 # pxd Speak privacy policy
 
-_Last updated: 26 November 2026_
+_Last updated: 16 December 2026_
 
 pxd Speak reads text aloud on your PC. It is made by pxd (pxdtek.com).
 
 ## What pxd Speak collects
-**Nothing.** There is no account, no analytics, no tracking and no advertising. The text you read, the files you open
-and the audio pxd Speak makes never leave your PC.
+**Nothing on its own.** There is no account, no analytics, no tracking and no advertising. The text you read, the files
+you open and the audio pxd Speak makes never leave your PC. The only thing it ever sends about you is a message you
+choose to send with Send feedback (below).
+
+## Send feedback
+Only when you use Send feedback (Settings tab or tray menu) and press Send, pxd Speak sends pxd support at pxdtek.com:
+what you wrote, your name and email if you filled them in, the app's name and version, your Windows version, and a random
+number made on your PC that groups your own tickets. The app's diagnostic info (its version, system details and
+settings, with keys and passwords hidden) goes too only if you leave that box ticked, and you can read it first. Your
+internet address is used to stop abuse. It's kept to answer you and isn't shared or sold. To have a ticket deleted, ask
+on its page.
 
 ## What stays on your PC
 - **Settings** (voice, speed, hotkeys, the text on the Read tab): `%APPDATA%\pxdSpeak\settings.json`.
@@ -34,7 +43,7 @@ The app only asks the Store whether this Microsoft account owns the add-on. Micr
 https://privacy.microsoft.com/privacystatement
 
 ## Children
-pxd Speak collects no data from anyone, including children.
+pxd Speak collects no data from anyone, including children, except what someone chooses to send with Send feedback.
 
 ## Contact
 Questions: open an issue at https://github.com/pxdtek/pxdSpeak/issues
